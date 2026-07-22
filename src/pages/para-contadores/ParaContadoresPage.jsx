@@ -23,7 +23,8 @@ import Reveal from '../../components/Reveal'
 import SectionHeading from '../../components/SectionHeading'
 import WhatsAppFloat from '../../components/WhatsAppFloat'
 import CTABanner from '../../components/CTABanner'
-import { BASE, FIRMA_PLANES, WHATSAPP } from '../../data/site'
+import FAQSection from '../../components/FAQSection'
+import { BASE, FAQS, FIRMA_PLANES, WHATSAPP } from '../../data/site'
 
 const PANEL_FEATURES = [
   {
@@ -396,6 +397,7 @@ export default function ParaContadoresPage() {
         <PanelSection />
         <DistribucionSection />
         <ProductosExtra />
+        <FAQSection faqs={FAQS['para-contadores']} title="Preguntas frecuentes de contadores y distribuidores" />
         <CTABanner
           title="Únete a la red de distribuidores contadores"
           description="Regístrate hoy sin inversión inicial. Capacitación, precios preferenciales y soporte 24/7 desde el primer día."

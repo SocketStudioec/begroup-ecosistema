@@ -22,7 +22,8 @@ import Reveal from '../../components/Reveal'
 import SectionHeading from '../../components/SectionHeading'
 import WhatsAppFloat from '../../components/WhatsAppFloat'
 import CTABanner from '../../components/CTABanner'
-import { BASE, WHATSAPP } from '../../data/site'
+import FAQSection from '../../components/FAQSection'
+import { BASE, FAQS, WHATSAPP } from '../../data/site'
 
 const HERRAMIENTAS = [
   {
@@ -277,6 +278,7 @@ export default function ParaTiPage() {
         <Hero />
         <FirmaSection />
         <Herramientas />
+        <FAQSection faqs={FAQS['para-ti']} title="Preguntas frecuentes sobre tu firma y facturación" />
         <CrossLinks />
         <CTABanner
           title="Empieza hoy con tu firma electrónica"

@@ -23,7 +23,8 @@ import Reveal from '../../components/Reveal'
 import SectionHeading from '../../components/SectionHeading'
 import WhatsAppFloat from '../../components/WhatsAppFloat'
 import CTABanner from '../../components/CTABanner'
-import { BASE, NICHOS, PRODUCTOS, STATS, TESTIMONIOS, WHATSAPP } from '../../data/site'
+import FAQSection from '../../components/FAQSection'
+import { BASE, FAQS, NICHOS, PRODUCTOS, STATS, TESTIMONIOS, WHATSAPP } from '../../data/site'
 
 const PRODUCT_ICONS = [FileSignature, Receipt, PenLine, FolderCog, FileSpreadsheet, Banknote, GraduationCap, Wrench]
 
@@ -397,6 +398,7 @@ export default function HomePage() {
         <Ecosistema />
         <NichosEditorial />
         <Testimonios />
+        <FAQSection faqs={FAQS.home} title="Preguntas frecuentes sobre Begroup" />
         <CTABanner
           secondary={{ label: 'Quiero ser distribuidor', href: `${BASE}para-contadores/#distribuidor` }}
         />

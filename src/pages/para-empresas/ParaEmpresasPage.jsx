@@ -22,7 +22,8 @@ import Reveal from '../../components/Reveal'
 import SectionHeading from '../../components/SectionHeading'
 import WhatsAppFloat from '../../components/WhatsAppFloat'
 import CTABanner from '../../components/CTABanner'
-import { BASE, WHATSAPP } from '../../data/site'
+import FAQSection from '../../components/FAQSection'
+import { BASE, FAQS, WHATSAPP } from '../../data/site'
 
 const MARCAS_BLANCAS = [
   {
@@ -322,6 +323,7 @@ export default function ParaEmpresasPage() {
         <MarcasBlancas />
         <Servicios />
         <Proceso />
+        <FAQSection faqs={FAQS['para-empresas']} title="Preguntas frecuentes sobre alianzas B2B" />
         <CrossLinks />
         <CTABanner
           title="Hablemos de tu próximo producto digital"
