@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://socket-studio.com/demo-aplicaciones/begroup-ecosistema/sitemap.xml
